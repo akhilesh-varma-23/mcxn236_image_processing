@@ -10,7 +10,7 @@
 
 uint32_t HAL_ctimer_getTicks(void);
 void HAL_ctimer_IncrementTick(void);
-int main(void);
+int timer_interrupt_main(void);
 
 
 #endif /* TIMER_INTERRUPT_H */

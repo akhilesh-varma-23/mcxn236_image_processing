@@ -36,4 +36,8 @@ void HAL_uart_TransferCreateHandle(LPUART_Type *base,
                                  void *userData);
 
 size_t HAL_uart_TransferGetRxRingBufferLength(LPUART_Type *base, lpuart_handle_t *handle);
+
+void HAL_uart_EnableTxDMA(LPUART_Type *base, bool enable);
+
+void HAL_uart_EnableRxDMA(LPUART_Type *base, bool enable);
 #endif /* HAL_LPUART_H */

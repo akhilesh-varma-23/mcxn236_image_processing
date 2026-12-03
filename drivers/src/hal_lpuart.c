@@ -154,3 +154,14 @@ size_t HAL_uart_TransferGetRxRingBufferLength(LPUART_Type *base, lpuart_handle_t
     return  LPUART_TransferGetRxRingBufferLength(base,handle);
 }
 
+void HAL_uart_EnableTxDMA(LPUART_Type *base, bool enable)
+{
+    LPUART_EnableTxDMA(base, enable);
+}
+
+void HAL_uart_EnableRxDMA(LPUART_Type *base, bool enable)
+{
+    LPUART_EnableRxDMA(base, enable);
+}
+
+

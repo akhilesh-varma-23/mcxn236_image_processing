@@ -20,7 +20,7 @@ static void CTIMER0_Callback(uint32_t flags)
     HAL_ctimer_IncrementTick();
 }
 
-int main(void)
+int timer_interrupt_main(void)
 {
     volatile uint32_t previous_tick = 0U;
 
